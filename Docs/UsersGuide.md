@@ -387,7 +387,8 @@ GitHub allows 60 anonymous requests an hour (about two per component), and
 variable; otherwise the github.com credential stored in Git Credential Manager
 (the one `git push` uses), asked for without any sign-in window; otherwise no
 token. The log says which. The stored credential is only ever sent to
-`api.github.com`. After a refusal the check stops asking and says so. From the command line, `--check-online` prints the
+`api.github.com`. Your Windows sign-in is never sent, to any server; if your network's
+proxy requires Windows sign-in, the check may fail with a proxy error (not tested). After a refusal the check stops asking and says so. From the command line, `--check-online` prints the
 same findings after the run; it is advice and never changes the exit code.
 
 ## Reports (Optional)

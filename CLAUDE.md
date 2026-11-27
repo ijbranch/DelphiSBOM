@@ -55,6 +55,9 @@ and describe the partial state in the Next Action line.
   the API base is `https://api.github.com` (`ResolveGitHubToken`; test
   `CredentialIsNeverLookedUpForAnotherHost`). Tests replace `OnlineCredentialSource`; never let a test
   read the real credential
+- The online check's `THTTPClient` sets `UseDefaultCredentials := False`, so no host gets the user's
+  Windows logon (the RTL default answers any NTLM/Negotiate challenge; test `TOnlineCheckLogonTests`).
+  Any new HTTP client must do the same
 - After any code edit to `.pas`, `.dfm`, or `.dproj` files, prompt the user
   to build and report the result. Do not attempt to compile automatically.
 

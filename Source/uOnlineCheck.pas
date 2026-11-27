@@ -316,6 +316,9 @@ begin
         Client.Accept := 'application/vnd.github+json';
         Client.ConnectionTimeout := 10000;
         Client.ResponseTimeout := 20000;
+        // Never answer an NTLM or Negotiate challenge with the user's Windows logon: with the default
+        // (True) WinHTTP's automatic logon policy is LOW, so any host that asks gets it.
+        Client.UseDefaultCredentials := False;
 
         var Headers: TNetHeaders := nil;
 

@@ -40,7 +40,8 @@ uses
   TestCommandLine in 'TestCommandLine.pas',
   uGit in '..\Source\uGit.pas',
   uOnlineCheck in '..\Source\uOnlineCheck.pas',
-  TestOnlineCheck in 'TestOnlineCheck.pas';
+  TestOnlineCheck in 'TestOnlineCheck.pas',
+  TestOnlineCheckLogon in 'TestOnlineCheckLogon.pas';
 
 begin
 
