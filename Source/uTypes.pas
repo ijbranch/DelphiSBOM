@@ -302,7 +302,7 @@ const
   /// <summary>
   ///   Application version string.
   /// </summary>
-  AppVersion        = '1.0.1';
+  AppVersion        = '1.0.2';
 
   /// <summary>
   ///   Application display name.
