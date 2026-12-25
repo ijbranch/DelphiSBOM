@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- (2026-12-26) **Range and overflow checks are on in Release, as they were in Debug** — `DelphiSBOMTests.dproj`.  `DCC_RangeChecking` and `DCC_IntegerOverflowCheck`, per the estate rule of 2026-12-10 that this suite had missed.  **Why:** a read past the end of an array now fails the test; without the check it returns whatever is in memory and the test can still pass.
 - (2026-11-03) **PowerShell scripts declare their edition** — `GuiChecks.ps1`.  Each states #Requires -PSEdition Core
   (global `standards\powershell-editions.md`).
 
